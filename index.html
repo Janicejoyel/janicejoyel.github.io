@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Janice Joyel</title>
+<meta name="claude:search" content="Animated portfolio site of Janice Joyel, who works across AI, software, robotics and security. It opens on a cloud of colourful 3D dots that turns from a laser-scanned campus into a QR code, an AI chat, a shop shelf and a page search, one for each project. Below, each project has its own animation: customers racing for the last items in stock, a recorded AI assistant, a function-calling chat, growing accuracy bars and a grid of false alarms.">
+<meta name="description" content="Janice Joyel works across AI, software, robotics and security. Computer Science and AI student at Karunya Institute.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Janice Joyel: AI, software, robotics and security">
+<meta property="og:description" content="Assistants that answer from real data, machines that see, and tools that catch scams.">
+<meta property="og:url" content="https://janicejoyel.github.io/">
+<meta property="og:image" content="https://janicejoyel.github.io/portfolio-thumbnail.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#05212a;--sea2:#0a2f3a;--ice:#d8f1ef;--dim:#93b7ba;--hot:#ff8b61;--mist:#eef4f3;--ink:#07242d;--mid:#46646b;--line:#c4d5d4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--sea);color:var(--ice);font:400 18px/1.6 "Host Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.04;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5.6vw,72px)}h3{font-size:clamp(28px,3.4vw,42px)}p{margin:0;max-width:58ch}
+a{color:inherit;text-underline-offset:5px}img,video{display:block;width:100%;height:auto}
+.w{max-width:1240px;margin:auto;padding-inline:24px}.p{padding-block:clamp(72px,10vw,140px)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font:500 16px "Host Grotesk",sans-serif;text-decoration:none;cursor:pointer;background:var(--ice);color:var(--ink);border:1.5px solid var(--ice)}
+.btn.o{background:none;color:inherit;border-color:currentColor}.row{display:flex;flex-wrap:wrap;gap:12px}
+.meta{color:var(--dim);font-size:16px}.light{background:var(--mist);color:var(--ink)}.light .meta,.light .cap{color:var(--mid)}
+.cap{font-size:15px;line-height:1.45;color:var(--dim)}
+ul.k{padding-left:20px;margin:0}ul.k li+li{margin-top:9px}ul.k li::marker{color:var(--hot)}
+.link{font-weight:500;display:inline-block;padding:8px 0}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px 80px;align-items:center}.g>.t>*+*{margin-top:18px}
+@media(max-width:880px){.g{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:5;transition:background .3s,color .3s;color:var(--ice)}
+nav .w{display:flex;gap:4px 26px;padding-block:14px;font-size:16px}
+nav a{text-decoration:none;padding:7px 0}nav a:hover{text-decoration:underline}nav a:first-child{margin-right:auto;font-weight:600}
+nav a:first-child{opacity:0;visibility:hidden;transition:opacity .3s}nav.solid a:first-child{opacity:1;visibility:visible}nav.solid{background:var(--sea)}
+.stage{position:relative;min-height:600px;height:100vh;height:100svh;overflow:hidden;background:rgb(var(--bg,5 33 42))}
+#cloud,#tags{position:absolute;inset:0;width:100%;height:100%}
+.shade{position:absolute;inset:0;background:linear-gradient(rgb(var(--bg,5 33 42)/.85),transparent 90px),linear-gradient(90deg,rgb(var(--bg,5 33 42)) 4%,rgb(var(--bg,5 33 42)/.72) 34%,transparent 60%)}
+.hi{position:absolute;inset:60px 0 84px;display:flex;align-items:center}
+.hi h1{color:#fff;font-size:clamp(56px,min(12.4vw,19vh),190px);line-height:.84;letter-spacing:-.06em}
+.hi p{font-size:clamp(18px,1.7vw,23px);line-height:1.45;margin:calc(16px + 4vh) 0 clamp(18px,3.6vh,30px);max-width:36ch}
+.hi .w{margin-block:0}
+.tour{position:absolute;inset:auto 0 0;padding-bottom:22px}.tour .w{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:0 14px;align-items:start}
+.tour .s{border:0;background:none;color:#b9cfd1;text-align:left;font:500 16px/1.3 "Host Grotesk",sans-serif;padding:12px 0;min-height:56px;cursor:pointer;transition:color .3s}
+.tour .s::before{content:"";display:block;height:3px;border-radius:3px;margin-bottom:11px;background:linear-gradient(var(--hot),var(--hot)) 0/calc(var(--t,0)*100%) 100% no-repeat rgb(255 255 255/.2)}
+.tour .s[aria-pressed=true]{color:var(--ice)}.tour .s:nth-child(1){--hot:#ff8b61}.tour .s:nth-child(2){--hot:#ff5d8f}.tour .s:nth-child(3){--hot:#7fa2ff}.tour .s:nth-child(4){--hot:#5fe39a}.tour .s:nth-child(5){--hot:#ffab4a}
+#hold{align-self:center;border:1.5px solid rgb(255 255 255/.45);background:none;color:#fff;border-radius:99px;min-height:44px;min-width:78px;font:500 15px "Host Grotesk",sans-serif;cursor:pointer}
+#tags g{opacity:0;transition:opacity .35s}#tags g.on{opacity:1}
+#tags path{fill:none;stroke:var(--hot);stroke-width:2.5}#tags text{fill:var(--ink);font:600 15px "Host Grotesk",sans-serif}#tags rect{fill:var(--hot)}
+@media(max-width:700px){nav .w{gap:0 16px;font-size:15px}nav a:first-child{display:none}nav .w{justify-content:space-between}
+.hi{align-items:flex-end;inset:0 0 118px}.hi h1{font-size:58px}.hi p{font-size:17px;margin:20px 0 18px}.tour{padding-bottom:12px}.tour .w{gap:0 8px;position:relative;padding-top:34px}.tour .s{font-size:0;min-height:48px}.tour .s[aria-pressed=true]::after{content:attr(data-name);position:absolute;left:24px;top:4px;font-size:16px}#hold{min-width:64px;font-size:14px}.shade{background:linear-gradient(0deg,rgb(var(--bg,5 33 42)) 12%,rgb(var(--bg,5 33 42)/.78) 46%,transparent 70%)}}
+</style>
+<nav id="nav" aria-label="Main"><div class="w"><a href="#top">Janice Joyel</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header id="fly"><div class="stage" id="top">
+  <canvas id="cloud" aria-hidden="true"></canvas><div class="shade"></div><svg id="tags" aria-hidden="true"></svg>
+  <div class="hi" id="hi"><div class="w" style="width:100%">
+    <h1>Janice<br>Joyel</h1>
+    <p>I work across AI, software, robotics and security, building assistants that answer from real data, machines that see, and tools that catch scams.</p>
+    <div class="row"><a class="btn" href="Janice-Joyel-Resume.pdf">Resume (PDF)</a><a class="btn o" href="https://github.com/Janicejoyel">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/janice-joyel-3b2149364/">LinkedIn</a></div>
+  </div></div>
+  <div class="tour"><div class="w" id="tour" role="group" aria-label="Projects shown in the animation">
+    <button class="s" type="button" data-name="Campus robot">Campus robot</button>
+    <button class="s" type="button" data-name="Phishing detector">Phishing detector</button>
+    <button class="s" type="button" data-name="AI Advisor">AI Advisor</button>
+    <button class="s" type="button" data-name="Siflon">Siflon</button>
+    <button class="s" type="button" data-name="Y2Help">Y2Help</button>
+    <button id="hold" type="button">Pause</button>
+  </div></div>
+</div></header>
+
+<main>
+<style>
+.job{padding-top:clamp(48px,6vw,84px)}
+.demo{--hot:#5fe39a;background:#04271c;color:var(--ice);border-radius:18px;padding:clamp(18px,2.6vw,32px)}
+.lane{position:relative;height:300px;margin-block:6px 16px}
+.c{position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#8fc7ac;transition:transform var(--d,.9s) cubic-bezier(.5,0,.2,1),background .25s,opacity .4s}
+.c.win{background:var(--hot)}.c.no{opacity:.35}
+.it{position:absolute;right:0;width:74px;height:74px;border-radius:12px;border:2px solid #8fc7ac;display:grid;place-items:center;font-size:14px;color:#b4dcc8;transition:background .3s,color .3s,border-color .3s}
+.it.sold{background:var(--hot);border-color:var(--hot);color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}.bar p{font-size:16px;min-height:26px}
+.nums{display:flex;flex-wrap:wrap;gap:10px 34px;padding:0;margin:26px 0 0}.nums div{display:flex;flex-direction:column-reverse}.nums dt{font-size:15px;color:var(--mid)}.nums dd{margin:0;color:#0f7f4b;font-size:38px;font-weight:500;letter-spacing:-.03em;line-height:1.15}
+.vid{border-radius:18px;overflow:hidden;border:1px solid var(--line);max-width:540px;justify-self:center;margin:0;background:#fff}
+.vid button{position:absolute;right:12px;top:12px}
+</style>
+<section class="p light" id="experience"><div class="w">
+  <h2>Experience</h2>
+  <article class="job g" id="siflon" style="--hot:#1fae6b">
+    <div class="t">
+      <h3>Siflon Veterinary Platform</h3>
+      <p class="meta">Backend and integration, team project. September 2026 to present</p>
+      <p>A platform for a veterinary medicine shop in Ballari, Karnataka. Customers check stock and reserve items, staff record sales, and the owner sees what to reorder.</p>
+      <ul class="k">
+        <li>Built and deployed the full backend for stock, sales, reservations, reports and purchase planning</li>
+        <li>Kept cost and profit visible to the owner only, checked by automated tests</li>
+        <li>Connected the mobile app and web dashboard to live data, with product search in English, Kannada and Telugu</li>
+      </ul>
+      <dl class="nums"><div><dt>API endpoints</dt><dd data-n="89">89</dd></div><div><dt>automated tests</dt><dd data-n="129">129</dd></div><div><dt>database tables</dt><dd data-n="25">25</dd></div></dl>
+      <p class="meta">FastAPI, PostgreSQL, Firebase, React Native, Next.js</p>
+    </div>
+    <div>
+      <div class="demo" id="race">
+        <p>Ten customers. Three items left. Everyone taps Reserve at the same moment.</p>
+        <div class="lane" id="lane" aria-hidden="true"></div>
+        <div class="bar"><p id="said" role="status">Who gets one?</p><button class="btn" id="go" type="button">Reserve</button></div>
+      </div>
+      <p class="cap" style="margin-top:12px">An illustration of a real test: the backend must hand out exactly three, never four.</p>
+    </div>
+  </article>
+  <article class="job g" id="y2help" style="--hot:#ef7f1a">
+    <div class="t">
+      <h3>Y2Help.org</h3>
+      <p class="meta">Intern, Digital Experience team. June to July 2026</p>
+      <p>Y2Help is a non-profit in Coimbatore. I built the Y2Help AI Companion, a website assistant that lets visitors ask for what they need and sends them to the right page.</p>
+      <ul class="k">
+        <li>Wrote a crawler that reads the website and turns its content into a searchable index</li>
+        <li>Used sentence embeddings to match questions by meaning, not just keywords</li>
+        <li>Built a dashboard showing top questions, feedback and what the assistant could not answer</li>
+      </ul>
+      <p class="meta">Python, Flask, Sentence Transformers, Beautiful Soup</p>
+    </div>
+    <div style="justify-self:center;width:100%;max-width:540px">
+      <figure class="vid"><video id="vid" src="y2help-demo.mp4" poster="y2help-demo.jpg" width="676" height="672" muted loop playsinline preload="metadata" aria-label="Screen recording of the Y2Help AI Companion answering questions"></video></figure>
+      <div class="bar" style="margin-top:12px"><p class="cap">The real assistant, from my demo recording. Sped up.</p><button class="btn o" id="play" type="button">Pause</button></div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.proj{padding-top:clamp(64px,9vw,130px)}
+.chat{display:grid;gap:14px;align-content:start;min-height:330px;font-size:17px;line-height:1.45}
+.chat>*{transition:opacity .45s,transform .45s}.chat.run>*{opacity:0;transform:translateY(12px)}.chat.run>.in{opacity:1;transform:none}
+.u{justify-self:end;background:var(--ice);color:var(--ink);border-radius:18px 18px 4px 18px;padding:12px 17px;max-width:84%}
+.m{justify-self:start;background:var(--sea2);border-radius:18px 18px 18px 4px;padding:12px 17px;max-width:88%}
+.f{border:1.5px solid var(--hot);border-radius:12px;padding:13px 17px;max-width:none}.f b{color:var(--hot);font-weight:600}
+.f i{display:block;height:3px;background:var(--hot);margin-top:11px;transform-origin:left;transition:transform .9s .3s}.run .f:not(.in) i{transform:scaleX(0)}
+.bars{display:grid;gap:26px}.bars h4{font-weight:500;font-size:20px;margin:0 0 8px}
+.b{display:grid;grid-template-columns:84px minmax(0,1fr) 62px;gap:12px;align-items:center;font-size:16px;margin-top:8px}
+.b span:nth-child(2){height:26px;background:var(--sea2);border-radius:4px;overflow:hidden}.b span i{display:block;height:100%;background:#7fb5ba;transform-origin:left;width:calc(var(--v)*100%);transition:transform 1.4s cubic-bezier(.2,.7,.1,1)}
+.b.y i{background:var(--hot)!important}.b strong{font-weight:600;font-size:18px}.wait .b i{transform:scaleX(0)}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:56px}.shots figure,.fig{margin:0}.shots img,.fig img{border-radius:14px}.shots .cap,.fig .cap{margin-top:12px}
+.dots{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));gap:clamp(3px,.6vw,8px);margin-block:20px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#2c5c66;transition:background .4s,transform .4s;transition-delay:calc(var(--k)*3ms)}.dots i.bad{background:var(--hot);transform:scale(1.18)}
+.seg{display:inline-flex;border:1.5px solid var(--dim);border-radius:99px;padding:3px}.seg button{border:0;background:none;color:inherit;font:500 16px "Host Grotesk",sans-serif;min-height:44px;padding:0 18px;border-radius:99px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ice);color:var(--ink)}
+@media(max-width:640px){.shots{grid-template-columns:minmax(0,1fr)}.dots{grid-template-columns:repeat(13,minmax(0,1fr))}}
+#work h2{padding-bottom:.18em}.band{--b:var(--sea);background:var(--b);box-shadow:0 0 0 100vmax var(--b);clip-path:inset(0 -100vmax);padding-block:clamp(72px,9vw,124px)!important}
+#advisor{--b:#0b123c;--hot:#7fa2ff;--sea2:#1a2560;--dim:#a9b5e6}#robot{--hot:#ff8b61}#phishing{--b:#260a1e;--hot:#ff5d8f;--sea2:#451a38;--dim:#dcaec4}
+#phishing .dots i:not(.bad){background:#6b3a58}
+</style>
+<section class="p" id="work" style="background:#0b123c;padding-bottom:0"><div class="w">
+  <h2>Projects</h2>
+  <article class="g band" id="advisor" style="padding-top:clamp(40px,5vw,64px)!important">
+    <div class="t">
+      <h3>Colabro AI Advisor</h3>
+      <p class="meta">Next.js, Gemini API, PostgreSQL, Prisma. August 2026</p>
+      <p>Students often don’t know which career fits what they have already built. The advisor reads their skills and projects on Colabro, a campus collaboration platform, and suggests a path.</p>
+      <ul class="k">
+        <li>Returns structured output: a career, the reason, skill gaps and an order to learn them in</li>
+        <li>Fetches learning resources from the database through function calling, so the chat does not invent links</li>
+        <li>Gives students with an empty profile a short quiz instead of a blank screen</li>
+      </ul>
+      <a class="link" href="https://github.com/moses-fdo/project-finder/tree/janicejoyel">See the advisor code</a>
+    </div>
+    <div>
+      <div class="chat" id="chat">
+        <p class="u">Where can I learn what I’m missing for frontend?</p>
+        <p class="f"><b>The model calls a function</b><br>getResources(“Frontend Developer”)<i></i></p>
+        <p class="f"><b>The database answers</b><br>Roadmap steps, each with its own links<i></i></p>
+        <p class="m">Here is your roadmap, in order. Start with the first step, since the later ones build on it.</p>
+      </div>
+      <div class="bar" style="margin-top:18px"><p class="cap">How a question flows through the advisor. Example wording.</p><button class="btn o" id="again" type="button">Replay</button></div>
+    </div>
+  </article>
+
+  <article class="band" id="robot">
+    <div class="g">
+      <div class="t">
+        <h3>Campus security robot that sees at night</h3>
+        <p class="meta">YOLOv8, OpenCV, Webots, Flask. October 2026. Team project</p>
+        <p>Ready-made detectors struggle in the dark. In a simulated campus, the standard model found only 5% of suitcases, so I trained one for the job.</p>
+        <ul class="k">
+          <li>Built a pipeline that generated and labelled 900 training and test images automatically</li>
+          <li>Tested image brightening, found it made the trained model worse, and switched it off</li>
+          <li>Added tracking that recognises the same person again and flags loitering</li>
+        </ul>
+        <a class="link" href="https://github.com/Janicejoyel/VisionSecurityRobot">See the robot code</a>
+      </div>
+      <div class="bars" id="bars">
+        <div><h4>Overall accuracy (mAP@0.5)</h4><div class="b"><span>Standard</span><span><i style="--v:.46"></i></span><strong>0.46</strong></div><div class="b y"><span>Mine</span><span><i style="--v:.91"></i></span><strong>0.91</strong></div></div>
+        <div><h4>Suitcases found</h4><div class="b"><span>Standard</span><span><i style="--v:.05"></i></span><strong>5%</strong></div><div class="b y"><span>Mine</span><span><i style="--v:.9"></i></span><strong>90%</strong></div></div>
+        <div><h4>People found</h4><div class="b"><span>Standard</span><span><i style="--v:.66"></i></span><strong>66%</strong></div><div class="b y"><span>Mine</span><span><i style="--v:.88"></i></span><strong>88%</strong></div></div>
+        <p class="cap">Measured on 150 simulated night images the model had never seen.</p>
+      </div>
+    </div>
+    <div class="shots">
+      <figure><img src="robot-intruder.jpg" width="1248" height="762" loading="lazy" alt="Simulated night camera view with a box around a walking person, labelled person 0.92, 4.2 metres"><figcaption class="cap">The robot detects a person and estimates the distance.</figcaption></figure>
+      <figure><img src="robot-night.jpg" width="1248" height="761" loading="lazy" alt="Dark simulated campus with boxes around two people and a suitcase"><figcaption class="cap">A night test image, labelled automatically.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="band g" id="phishing">
+    <div class="t">
+      <h3>QR code phishing detector</h3>
+      <p class="meta">scikit-learn, OpenCV, Streamlit, VirusTotal API. October 2026</p>
+      <p>You can’t tell where a QR code leads by looking at it. This tool reads the hidden link, checks it three ways, and explains its verdict in plain English.</p>
+      <ul class="k">
+        <li>99.6% precision and 85.1% accuracy on 456 real links</li>
+        <li>False alarms down from 13.5% to 0.6% after adding a domain reputation check</li>
+        <li>Still misses about one in five phishing links when live threat feeds are off, which is the next thing to improve</li>
+      </ul>
+      <a class="link" href="https://github.com/Janicejoyel/qr-phishing-detector">See the detector code</a>
+    </div>
+    <div>
+      <p id="falseSaid" role="status" style="font-size:clamp(20px,2.2vw,26px);line-height:1.3">1 of 156 safe links wrongly flagged</p>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <div class="seg" role="group" aria-label="Compare versions of the detector"><button type="button" id="v0" aria-pressed="false">Before</button><button type="button" id="v1" aria-pressed="true">With reputation check</button></div>
+      <p class="cap" style="margin-top:14px">Each dot is one safe link from the test set.</p>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 80px;margin-top:48px}.two article>*+*{margin-top:10px}
+.sk{margin:56px 0 0}.sk div{display:grid;grid-template-columns:250px minmax(0,1fr);gap:4px 32px;padding-block:20px;border-top:1px solid var(--line)}.sk dt{font-weight:600}.sk dd{margin:0}
+@media(max-width:700px){.two,.sk div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="p light" id="skills"><div class="w">
+  <h2>Research, skills and education</h2>
+  <div class="two">
+    <article><h3 style="font-size:28px">Explainable autism analysis</h3><p class="meta">Paper in preparation</p><p>Writing a paper on DR-XMGAT, a graph-attention model that combines face images and audio.</p></article>
+    <article><h3 style="font-size:28px">N.O.I.S.E. magazine</h3><p class="meta">2026 to present</p><p>On the content team for the AIML department’s magazine.</p></article>
+  </div>
+  <dl class="sk">
+    <div><dt>AI and LLMs</dt><dd>Gemini API, prompt design, function calling, structured outputs, sentence embeddings</dd></div>
+    <div><dt>Machine learning</dt><dd>scikit-learn, YOLOv8, OpenCV, Hugging Face Transformers, Pandas, NumPy</dd></div>
+    <div><dt>Languages and backend</dt><dd>Python, Java, SQL, TypeScript, FastAPI, Flask, Next.js, PostgreSQL, Prisma</dd></div>
+    <div><dt>Education</dt><dd>B.Tech, Computer Science and Artificial Intelligence, Karunya Institute of Technology and Sciences, 2024 to 2028. CGPA 9.4 out of 10</dd></div>
+    <div><dt>Certifications</dt><dd>Elements of AI (University of Helsinki), Python Essentials 1 and 2 (Cisco)</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer class="p" id="contact" style="background:#08203f;--hot:#ffab4a"><div class="w">
+  <h2>Looking for a software or AI internship</h2>
+  <a href="mailto:janicejoyel@karunya.edu.in" style="display:inline-block;font-size:clamp(20px,3.4vw,40px);letter-spacing:-.02em;margin-block:28px;overflow-wrap:anywhere">janicejoyel@karunya.edu.in</a>
+  <div class="row"><button class="btn" id="copy" type="button">Copy email</button><a class="btn o" href="https://github.com/Janicejoyel">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/janice-joyel-3b2149364/">LinkedIn</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,rand=(()=>{let s=7;return()=>(s=(s*16807)%2147483647)/2147483647})();
+const onView=(el,fn,th=.35)=>{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();fn()}}),{threshold:th});o.observe(el)};
+
+/* ---------- 3D laser scan: rays are cast from a robot at the origin, so objects leave real shadows ---------- */
+{
+  const S=[0,1.6,0],box=[],ball=[],pole=[];
+  const B=(a,b,c,d,h)=>box.push([a,0,c,b,h,d,0]);
+  B(-34,-15,9,27,10);B(13,32,17,34,13);B(-11,8,35,45,8);B(-30,-13,-30,-9,9);B(15,31,-28,-7,11);B(-13.5,-11,14,20,1);B(-3,1,24,25,.8);
+  [[-9,8],[10,12],[-8,24],[9.5,27],[-10,-9],[12,-8],[-2,30],[3,-16]].forEach(([x,z])=>{pole.push([x,z,.24,0,3,0]);ball.push([x,4.4,z,2,0])});
+  [[-5,16],[7,20],[1.5,-9]].forEach(([x,z])=>pole.push([x,z,.09,0,5.5,0]));
+  const person=(x,z)=>{pole.push([x-.13,z,.1,0,.85,1],[x+.13,z,.1,0,.85,1],[x,z,.26,.85,1.45,1]);pole.push([x-.34,z,.075,.8,1.42,1],[x+.34,z,.075,.8,1.42,1]);ball.push([x,1.64,z,.16,1])};
+  person(4.4,8.2);person(-3.4,12.5);box.push([6.4,0,9.4,6.95,.8,9.75,1]);
+  const objs=[{n:'person',a:[3.95,0,7.85],b:[4.85,1.85,8.55]},{n:'suitcase',a:[6.3,0,9.3],b:[7.05,.88,9.85]},{n:'person',a:[-3.85,0,12.15],b:[-2.95,1.85,12.85]}];
+  objs.forEach(o=>o.d=Math.hypot((o.a[0]+o.b[0])/2,(o.a[2]+o.b[2])/2).toFixed(1));
+  const small=innerWidth<700,ch=small?64:96,az=small?620:1050,pts=[];
+  const shoot=(dx,dy,dz)=>{
+    let t=dy<0?-S[1]/dy:1e9,k=0;
+    for(const b of box){let n=1e-3,f=t,o=1;for(let i=0;i<3;i++){const d=[dx,dy,dz][i]||1e-9;let p=(b[i]-S[i])/d,q=(b[i+3]-S[i])/d;if(p>q)[p,q]=[q,p];n=Math.max(n,p);f=Math.min(f,q);if(n>f){o=0;break}}if(o&&n<t){t=n;k=b[6]?2:1}}
+    for(const s of ball){const x=S[0]-s[0],y=S[1]-s[1],z=S[2]-s[2],h=x*dx+y*dy+z*dz,q=h*h-(x*x+y*y+z*z-s[3]*s[3]);if(q>0){const u=-h-Math.sqrt(q);if(u>0&&u<t){t=u;k=s[4]?2:1}}}
+    for(const c of pole){const x=S[0]-c[0],z=S[2]-c[1],a=dx*dx+dz*dz,h=x*dx+z*dz,q=h*h-a*(x*x+z*z-c[2]*c[2]);if(q>0){const u=(-h-Math.sqrt(q))/a,y=S[1]+dy*u;if(u>0&&u<t&&y>c[3]&&y<c[4]){t=u;k=c[5]?2:1}}}
+    return t<62?[t,k]:null};
+  const ray=(e,a,j)=>{const c=Math.cos(e),dx=c*Math.sin(a),dy=Math.sin(e),dz=c*Math.cos(a),r=shoot(dx,dy,dz);if(r&&(!j||r[1]===2)){const t=r[0]+(rand()-.5)*.05;pts.push(S[0]+dx*t,S[1]+dy*t,S[2]+dz*t,r[1])}};
+  for(let i=0;i<ch;i++){const e=(-34+58*Math.pow(i/(ch-1),.8))*Math.PI/180;for(let j=0;j<az;j++)ray(e,j/az*6.28318+rand()*.002)}
+  /* extra rays aimed at people and the suitcase, as a robot looks closer at what it finds */
+  objs.forEach(o=>{for(let i=0;i<(small?1300:2300)*(o.b[0]-o.a[0])*o.b[1];i++){const x=o.a[0]+rand()*(o.b[0]-o.a[0]),y=rand()*o.b[1],z=(o.a[2]+o.b[2])/2;ray(Math.atan2(y-S[1],Math.hypot(x,z)),Math.atan2(x,z),1)}});
+
+
+  /* every project is drawn with the same dots: each picture is painted flat, then its pixels become points in 3D */
+  const N=pts.length/4,C=[5,3.7,9],R=3.5,QR="1111111010111110001111111|1000001001100100101000001|1011101000110111101011101|1011101000011101001011101|1011101001000110101011101|1000001000110010001000001|1111111010101010101111111|0000000010101111100000000|1101101001111000101000001|0001000101010111000111110|0111111100111101011001001|1001110011100001101011111|0101011101001000101100001|1110100010011111100010010|1100101111001011010011111|1001110111111000000101101|1010111011111101111110110|0000000011000100100010110|1111111001110110101010001|1000001001100101100010011|1011101010100011111110010|1011101011010001011000011|1011101001011001010011111|1000001011111000010110111|1111111011001000101001001".split('|');
+  const paint=fn=>{
+    const c=document.createElement('canvas');c.width=c.height=360;const g=c.getContext('2d',{willReadFrequently:true});g.lineCap=g.lineJoin='round';fn(g);
+    const d=g.getImageData(0,0,360,360).data,on=[];for(let i=0;i<129600;i++)if(d[i*4+3]>100)on.push(i);
+    const out=new Float32Array(N*4),solid=Math.floor(N*(small?.6:.5));
+    for(let n=0;n<N;n++){const o=n*4;
+      if(n<solid&&on.length){const i=on[Math.floor(rand()*on.length)],red=d[i*4]>200&&d[i*4+2]<150,z=(d[i*4+1]/255-.5)*(red?0:1.1);
+        out[o]=C[0]+((i%360+rand())/180-1)*R;out[o+1]=C[1]-((Math.floor(i/360)+rand())/180-1)*R;out[o+2]=C[2]+(rand()-.5)*(red?.07:.22)+(red?-.3:z);out[o+3]=red?2:1}
+      else{const k=Math.floor(rand()*46),rr=1.2+k*.62,th=rand()*6.28318;out[o]=C[0]+Math.sin(th)*rr;out[o+1]=-.6;out[o+2]=C[2]+Math.cos(th)*rr;out[o+3]=0}}
+    return out};
+  const ICE='#e0ffff',MIDC='#c080ff',HOT='#ff8b61',rr=(g,x,y,w,h,q)=>{g.beginPath();g.roundRect(x,y,w,h,q)};
+  const qr=g=>{const u=360/QR.length;QR.forEach((row,y)=>[...row].forEach((v,x)=>{if(v==='1'){const eye=(x>1&&x<5||x>QR.length-6&&x<QR.length-2)&&y>1&&y<5||x>1&&x<5&&y>QR.length-6&&y<QR.length-2;g.fillStyle=eye?HOT:ICE;g.fillRect(x*u+.8,y*u+.8,u-1.6,u-1.6)}}))};
+  const chat3=g=>{g.lineWidth=5;g.strokeStyle=ICE;rr(g,110,14,240,84,26);g.stroke();g.lineWidth=9;g.beginPath();g.moveTo(140,44);g.lineTo(318,44);g.moveTo(140,68);g.lineTo(256,68);g.stroke();
+    g.strokeStyle=HOT;g.lineWidth=6;rr(g,40,130,280,92,12);g.stroke();g.fillStyle=HOT;g.font='600 37px "Host Grotesk",sans-serif';g.textAlign='center';g.fillText('getResources( )',180,188);
+    g.strokeStyle=ICE;g.lineWidth=5;rr(g,10,254,250,92,26);g.stroke();g.lineWidth=9;g.beginPath();g.moveTo(40,284);g.lineTo(226,284);g.moveTo(40,316);g.lineTo(170,316);g.stroke()};
+  const shelf=g=>{g.fillStyle=ICE;[112,232,352].forEach(y=>g.fillRect(4,y-4,352,8));const last={'1,3':1,'2,1':1,'0,2':1};
+    [0,1,2].forEach(y=>[0,1,2,3].forEach(x=>{const X=18+x*86,Y=[108,228,348][y],h=last[y+','+x];g.strokeStyle=g.fillStyle=h?HOT:ICE;g.lineWidth=5;
+      if((x+y)%2){rr(g,X+6,Y-62,54,58,9);g.stroke();g.fillRect(X+18,Y-82,30,14)}else{rr(g,X+3,Y-54,62,50,4);g.stroke()}
+      const cx=X+(((x+y)%2)?33:34),cy=Y-30;g.fillRect(cx-4,cy-14,8,28);g.fillRect(cx-14,cy-4,28,8)}))};
+  const pages=g=>{const P=[[8,10],[266,4],[4,250],[262,246]];g.lineWidth=4;P.forEach(([x,y],i)=>{const h=i===1;g.strokeStyle=h?HOT:MIDC;g.beginPath();g.moveTo(x+44,y+52);g.lineTo(180,180);g.stroke()});
+    g.globalCompositeOperation='destination-out';rr(g,66,140,228,80,40);g.fill();P.forEach(([x,y])=>{rr(g,x,y,88,106,8);g.fill()});g.globalCompositeOperation='source-over';
+    P.forEach(([x,y],i)=>{const h=i===1;g.strokeStyle=g.fillStyle=h?HOT:MIDC;g.lineWidth=5;rr(g,x+3,y+3,82,100,8);g.stroke();g.fillRect(x+16,y+18,56,12);[44,58,72,86].forEach((q,j)=>g.fillRect(x+16,y+q,j===3?30:56,5))});
+    g.strokeStyle=ICE;g.lineWidth=6;rr(g,66,140,228,80,40);g.stroke();g.beginPath();g.arc(108,176,15,0,7);g.moveTo(120,188);g.lineTo(132,200);g.stroke();g.lineWidth=8;g.beginPath();g.moveTo(152,180);g.lineTo(258,180);g.stroke()};
+
+  const cv=$('cloud'),gl=cv.getContext('webgl',{alpha:false,antialias:false}),svg=$('tags'),fly=$('fly'),steps=[...document.querySelectorAll('.tour .s')],hold=$('hold');
+  if(!gl)document.querySelector('.tour').hidden=true;
+  else{
+    const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pr=gl.createProgram();
+    gl.attachShader(pr,sh(gl.VERTEX_SHADER,`attribute vec4 p,p2;uniform vec3 e,r,u,f,c;uniform vec2 k,rot,scan;uniform float sweep,grow,px,m,s1,s2,wave;uniform vec3 pal[6];varying float a;varying vec3 tint;
+      vec3 hue(vec4 v,float s,vec3 lo,vec3 hi,vec3 hot){float g=mix(smoothstep(-3.6,3.6,(v.x-c.x)*.55+(v.y-c.y)*.85),smoothstep(0.,9.,v.y),s);return v.w>1.5?hot:v.w<.5&&s<.5?lo:mix(lo,hi,g);}
+      vec3 turn(vec3 v,float t,float s){vec3 d=v-c;float q=t*s;return c+vec3(d.x*cos(q)+d.z*sin(q),d.y,-d.x*sin(q)+d.z*cos(q));}
+      vec2 look(vec4 v,float s){float d=length(v.xz);
+        float up=(v.w>.5&&v.w<1.5)?1.:0.,t=mod(sweep-atan(v.x,v.z),6.28318);
+        float lid=(.24+1.1*exp(-t*1.7)+(v.w>1.5?.22:0.)+up*.42)*mix(smoothstep(58.,14.,d),1.,up)*step(d,grow)+smoothstep(3.,0.,grow-d)*step(d,grow)*.8;
+        float fl=length(v.xz-c.xz),pic=v.w<.5?.34*smoothstep(28.,3.,fl)*(.55+.45*sin(fl*.7-wave)):.5+.75*exp(-abs(v.y-scan.x)*2.4)+(v.w>1.5?.25:0.);
+        return vec2(mix(pic,lid,s),mix(v.w<.5?17.:21.,v.w>1.5?16.:28.+up*22.,s));}
+      void main(){float h=fract(sin(dot(p.xyz,vec3(12.9,78.2,37.7)))*43758.5),t=smoothstep(h*.45,h*.45+.55,m);
+        vec3 A=turn(p.xyz,rot.x,1.-s1),B=turn(p2.xyz,rot.y,1.-s2),v=mix(A,B,t);float mid=t*(1.-t)*4.,an=h*6.28+t*3.;v+=vec3(sin(an),cos(an*1.3)*.7+.5,cos(an))*mid*(1.+h*2.2);
+        vec3 q=v-e;float z=dot(q,f);gl_Position=vec4(dot(q,r)*k.x,dot(q,u)*k.y,0.,z);
+        vec2 l=mix(look(p,s1),look(p2,s2),t);tint=mix(hue(p,s1,pal[0],pal[1],pal[2]),hue(p2,s2,pal[3],pal[4],pal[5]),t);a=l.x*smoothstep(.4,2.,z)*(1.-mid*.25);
+        gl_PointSize=clamp(px*l.y/z,1.3*px,4.*px);}`));
+    gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision mediump float;varying float a;varying vec3 tint;void main(){vec2 c=gl_PointCoord-.5;float m=smoothstep(.25,.1,dot(c,c));
+      vec3 col=mix(tint,vec3(1.),smoothstep(.75,1.7,a)*.6);gl_FragColor=vec4(col*a*m,1.);}`));
+    gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(pr)||gl.getShaderInfoLog(gl.getAttachedShaders(pr)[0]));gl.useProgram(pr);
+    const buf=d=>{const o=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,o);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);return o};
+    const look=[()=>new Float32Array(pts),()=>paint(qr),()=>paint(chat3),()=>paint(shelf),()=>paint(pages)],made=[],get=i=>made[i]||(made[i]=buf(look[i]()));
+    const L=['p','p2'].map(n=>gl.getAttribLocation(pr,n));L.forEach(l=>gl.enableVertexAttribArray(l));
+    const bind=(l,b)=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.vertexAttribPointer(l,4,gl.FLOAT,false,0,0)};
+    const U={};['e','r','u','f','c','k','rot','scan','sweep','grow','px','m','s1','s2','wave','pal'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+    gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.clearColor(5/255,33/255,42/255,1);gl.uniform3fv(U.c,C);
+    svg.innerHTML=objs.map(o=>`<g><path/><rect height="26"/><text>${o.n} ${o.d} m</text></g>`).join('');
+    const gs=[...svg.children],tw=objs.map((o,i)=>gs[i].querySelector('text').getComputedTextLength()+18);
+    /* one palette per project: low colour, high colour, highlight, background */
+    const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),PAL=[['#23c9b7','#6fa8ff','#ff7d4d','#05212a'],['#ff5f9a','#ffc067','#fff0b0','#260a1e'],['#5b7bff','#57e6e0','#ffd166','#0b123c'],['#27c97a','#c9f26b','#ffcf4a','#04271c'],['#38a3ff','#7fe3ff','#ff9a3d','#08203f']].map(p=>p.map(hex));
+    const BG=[...PAL[0][3]],page=document.documentElement;
+    const LAST=[9,6,6,6,6],MOVE=2.1;let W,H,D,mx=0,my=0,cx=0,cy=0,live=true,raf=0,prev=0,s=0,from=0,to=0,m=1,ts=0,run=!still,ang=0;
+    const nrm=v=>{const l=Math.hypot(...v);return v.map(x=>x/l)},mix=(a,b,t)=>a.map((x,i)=>x+(b[i]-x)*t),ease=t=>t*t*(3-2*t),lim=x=>Math.min(1,Math.max(0,x));
+    const mark=()=>steps.forEach((b,i)=>{b.setAttribute('aria-pressed',i===to);if(i!==to)b.style.setProperty('--t',0)});
+    const goTo=i=>{if(i===to&&m>=1){ts=0;return}if(m<.5)from=from;else from=to;to=i;m=still?1:0;ts=0;get(i);mark();if(still)draw(0)};
+    const eye=(i,t,tall)=>{
+      if(i===0){const q=ease(lim((t-3.2)/4.6))*.93;return[mix([-1.5+Math.sin(s*.16)*1.4+cx*1.6,7.4+cy*.9,-13],tall?[3.4+cx*.4,1.9,1.2]:[1.2+cx*.5,1.9+cy*.2,1.6],q),mix(tall?[1.6,-3.2,9]:[-4.2,.6,9],tall?[4.7,-1.5,9]:[1.6,.7,9],q)]}
+      return tall?[[5+cx*.6,2.2,-7.4],[5,-.5,9]]:[[cx*1.4-.4,3.6+cy*.8,-5.6],[.2,2.9,9]]};
+    const draw=dt=>{
+      s+=dt;ts+=dt;if(m<1)m=Math.min(1,m+dt/MOVE);cx+=(mx-cx)*.05;cy+=(my-cy)*.05;ang=Math.sin(s*.55)*.42+cx*.25;
+      if(run&&m>=1&&ts>LAST[to])goTo((to+1)%5);
+      const tall=W<760,k=ease(m),A=eye(from,from===0?99:0,tall),Bq=eye(to,ts,tall),e=mix(A[0],Bq[0],k),at=mix(A[1],Bq[1],k);
+      const f=nrm(at.map((v,i)=>v-e[i])),r=nrm([f[2],0,-f[0]]),u=[f[1]*r[2]-f[2]*r[1],f[2]*r[0]-f[0]*r[2],f[0]*r[1]-f[1]*r[0]];
+      const ky=tall?1.75:2.1,kx=ky*H/W,grow=still?99:Math.min(99,Math.pow(Math.max(0,s-.15),1.5)*13);
+      const nb=mix(PAL[from][3],PAL[to][3],k).map(Math.round);if(nb.join()!==BG.join()){nb.forEach((v,i)=>BG[i]=v);page.style.setProperty('--bg',nb.join(' '))}
+      gl.clearColor(BG[0]/255,BG[1]/255,BG[2]/255,1);gl.uniform3fv(U.pal,[from,to].flatMap(i=>PAL[i].slice(0,3).flat().map(v=>v/255)));
+      gl.clear(gl.COLOR_BUFFER_BIT);bind(L[0],get(from));bind(L[1],get(to));
+      gl.uniform3fv(U.e,e);gl.uniform3fv(U.r,r);gl.uniform3fv(U.u,u);gl.uniform3fv(U.f,f);gl.uniform2f(U.k,kx,ky);gl.uniform2f(U.rot,ang,ang);gl.uniform2f(U.scan,C[1]+Math.sin(s*1.3)*4.2,0);
+      gl.uniform1f(U.sweep,s*1.5%6.28318);gl.uniform1f(U.grow,grow);gl.uniform1f(U.px,D);gl.uniform1f(U.m,m);gl.uniform1f(U.s1,from?0:1);gl.uniform1f(U.s2,to?0:1);gl.uniform1f(U.wave,s*2.2%6.28318);
+      gl.drawArrays(gl.POINTS,0,N);
+      if(!still)steps[to].style.setProperty('--t',lim(ts/LAST[to]).toFixed(3));else steps[to].style.setProperty('--t',1);
+      objs.forEach((o,i)=>{const g=gs[i];if(to||m<.97){g.classList.remove('on');return}
+        let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,ok=1;for(let c=0;c<8;c++){const v=[c&1?o.b[0]:o.a[0],c&2?o.b[1]:o.a[1],c&4?o.b[2]:o.a[2]].map((n,j)=>n-e[j]),z=v[0]*f[0]+v[1]*f[1]+v[2]*f[2];if(z<.5){ok=0;break}
+          const X=(1+(v[0]*r[0]+v[1]*r[1]+v[2]*r[2])*kx/z)*W/2,Y=(1-(v[0]*u[0]+v[1]*u[1]+v[2]*u[2])*ky/z)*H/2;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)}
+        g.classList.toggle('on',!!ok&&grow>24&&(tall?y1<H*.44&&i<2:x0>W*.48)&&x0>6&&x1<W-6);if(!ok)return;
+        const l=Math.min(16,(x1-x0)/3);g.children[0].setAttribute('d',`M${x0} ${y0+l}V${y0}H${x0+l}M${x1-l} ${y0}H${x1}V${y0+l}M${x1} ${y1-l}V${y1}H${x1-l}M${x0+l} ${y1}H${x0}V${y1-l}`);
+        const ty=i===1?y1+6:y0-32,tx=Math.min(x0,W-tw[i]-6);g.children[1].setAttribute('x',tx);g.children[1].setAttribute('y',ty);g.children[1].setAttribute('width',tw[i]);g.children[2].setAttribute('x',tx+9);g.children[2].setAttribute('y',ty+18)});
+    };
+    const size=()=>{D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;gl.viewport(0,0,cv.width,cv.height);if(still)draw(0)};
+    const loop=n=>{raf=0;const dt=Math.min(.05,(n-(prev||n))/1000);prev=n;draw(dt);if(live)raf=requestAnimationFrame(loop)};
+    mark();if(still){s=9;hold.hidden=true}addEventListener('resize',size);size();
+    const heroSee=new IntersectionObserver(([x])=>{live=x.isIntersecting&&!still;prev=0;if(live&&!raf)raf=requestAnimationFrame(loop)});heroSee.observe(fly);
+    steps.forEach((b,i)=>b.addEventListener('click',()=>goTo(i)));
+    hold.addEventListener('click',()=>{run=!run;hold.textContent=run?'Pause':'Play'});
+    addEventListener('pointermove',v=>{mx=v.clientX/innerWidth*2-1;my=v.clientY/innerHeight*2-1});
+    document.fonts?.ready.then(()=>{[1,2,3,4].forEach((i,j)=>setTimeout(()=>get(i),900+j*350))});
+  }
+}
+const nav=$('nav'),bar=()=>nav.classList.toggle('solid',scrollY>$('fly').offsetHeight-70);addEventListener('scroll',bar,{passive:true});bar();
+
+/* ---------- Siflon: ten customers, three items ---------- */
+{
+  const lane=$('lane'),said=$('said'),go=$('go'),N=10,cs=[],its=[];let busy=0;
+  for(let i=0;i<N;i++){const c=document.createElement('span');c.className='c';lane.append(c);cs.push(c)}
+  for(let i=0;i<3;i++){const t=document.createElement('span');t.className='it';t.style.top=i*104+9+'px';t.textContent='In stock';lane.append(t);its.push(t)}
+  const put=(c,x,y,d)=>{c.style.setProperty('--d',d+'s');c.style.transform=`translate(${x}px,${y}px)`};
+  const home=()=>cs.forEach((c,i)=>{c.className='c';put(c,(i%2)*34,i*28+8,.6)}),reset=()=>{home();its.forEach(t=>{t.className='it';t.textContent='In stock'})};
+  const run=async()=>{if(busy)return;busy=1;go.disabled=true;reset();said.textContent='Ten requests, one moment…';const nap=t=>new Promise(r=>setTimeout(r,still?0:t));await nap(650);
+    const W=lane.clientWidth-74,o=cs.map((c,i)=>i).sort(()=>Math.random()-.5),win=o.slice(0,3);
+    o.forEach(i=>put(cs[i],W-62-Math.random()*16,118+(i-4.5)*9,.75+Math.random()*.15));await nap(1000);
+    win.forEach((i,k)=>{cs[i].classList.add('win');put(cs[i],W-34,k*104+35,.45);its[k].className='it sold';its[k].textContent='Reserved'});
+    o.slice(3).forEach(i=>{cs[i].classList.add('no');put(cs[i],(i%2)*34,i*28+8,.9)});await nap(700);
+    said.textContent='3 reserved. 7 told it’s out of stock.';go.textContent='Run it again';go.disabled=false;busy=0};
+  reset();go.addEventListener('click',run);onView($('race'),run,.6);
+}
+
+/* ---------- counters, chat, bars ---------- */
+if(!still){
+  document.querySelectorAll('[data-n]').forEach(d=>{onView(d,()=>{const n=+d.dataset.n,t=performance.now(),f=x=>{const k=Math.min(1,(x-t)/1100);d.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)},.8)});
+  $('bars').classList.add('wait');onView($('bars'),()=>$('bars').classList.remove('wait'),.4);
+}
+{
+  const chat=$('chat'),ks=[...chat.children];let ts=[];
+  const run=()=>{ts.forEach(clearTimeout);if(still)return;chat.classList.add('run');ks.forEach(k=>k.classList.remove('in'));ts=ks.map((k,i)=>setTimeout(()=>k.classList.add('in'),[250,1100,2500,3900][i]))};
+  $('again').addEventListener('click',run);if(!still){chat.classList.add('run');onView(chat,run,.4)}
+}
+
+/* ---------- phishing: 156 safe links, 21 false alarms before, 1 after ---------- */
+{
+  const dots=$('dots'),all=[];for(let i=0;i<156;i++){const d=document.createElement('i');d.style.setProperty('--k',i);dots.append(d);all.push(i)}
+  for(let i=155;i>0;i--){const j=Math.floor(rand()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
+  const show=v=>{const n=v?1:21,bad=new Set(all.slice(0,n));[...dots.children].forEach((d,i)=>d.classList.toggle('bad',bad.has(i)));$('falseSaid').textContent=`${n} of 156 safe links wrongly flagged`;$('v0').setAttribute('aria-pressed',!v);$('v1').setAttribute('aria-pressed',!!v)};
+  let touched=0;$('v0').addEventListener('click',()=>{touched=1;show(0)});$('v1').addEventListener('click',()=>{touched=1;show(1)});
+  show(still?1:0);if(!still)onView(dots,()=>setTimeout(()=>touched||show(1),1500),.5);
+}
+
+/* ---------- video plays only while visible ---------- */
+{
+  const v=$('vid'),b=$('play');let hold=still;
+  const label=()=>b.textContent=v.paused?'Play':'Pause';v.addEventListener('play',label);v.addEventListener('pause',label);label();
+  b.addEventListener('click',()=>{hold=!v.paused;v.paused?v.play().catch(()=>{}):v.pause()});
+  const seen=new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!hold)v.play().catch(()=>{})}else v.pause()},{threshold:.4});seen.observe(v);
+}
+$('copy').addEventListener('click',async()=>{const c=$('copy');try{await navigator.clipboard.writeText('janicejoyel@karunya.edu.in');c.textContent='Email copied'}catch{c.textContent='Select the address above to copy it'}setTimeout(()=>c.textContent='Copy email',2500)});
+}
+</script>
+</body>
+</html>
